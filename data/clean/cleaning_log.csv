@@ -1,0 +1,14 @@
+dataset,issue,rows affected,action
+sales,Exact duplicate rows,80,Removed
+sales,Inconsistent customer type labels,789,Standardised to 5 types
+sales,Order value stored as text with £,355,Converted to numbers
+sales,Order value zero or negative,47,Removed
+sales,Dates in DD/MM/YYYY format,2041,Converted to real dates
+sales,Blank customer type,67,Removed (cannot be assigned to a group)
+sales,Blank postage charge,118,Removed (free postage vs missing is unknowable)
+courier,Exact duplicate rows,60,Removed
+courier,Inconsistent courier labels,606,Standardised to 3 couriers
+courier,Blank courier charge,24,Removed
+courier,Zero charge (label never scanned),190,Removed from cost comparison
+join,Orders with no usable courier cost,321,Excluded from analysis
+join,Courier rows with no matching order,267,Excluded from analysis
